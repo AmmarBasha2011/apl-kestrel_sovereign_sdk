@@ -1,0 +1,20 @@
+{
+  "name": "kestrel_sovereign_sdk",
+  "package": "kestrel-sovereign-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة kestrel_sovereign_sdk للغة APL",
+  "description": "مكتبة kestrel_sovereign_sdk للغة APL. كلمات عربية للغة APL تلف حزمة kestrel_sdk.",
+  "entry": "kestrel_sovereign_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kestrel-sovereign-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kestrel_sovereign_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kestrel_sovereign_sdk"
+}
